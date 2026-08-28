@@ -1,0 +1,7 @@
+{
+  "name": "Mangal Dental - Clinic & Implant Center",
+  "description": "Demo website for Mangal Dental in Chhatrapati Sambhajinagar featuring an online appointment scheduler, patient testimonials, and a dental services gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
